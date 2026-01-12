@@ -1,0 +1,490 @@
+/*!
+ * Start Bootstrap - Business Casual Bootstrap Theme (http://startbootstrap.com)
+ * Code licensed under the Apache License v2.0.
+ * For details, see http://www.apache.org/licenses/LICENSE-2.0.
+ */
+
+ @font-face {
+    font-family: 'amatic_scregular';
+    src: url('../fonts/amaticsc-regular.eot');
+    src: url('../fonts/amaticsc-regular.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/amaticsc-regular.woff2') format('woff2'),
+         url('../fonts/amaticsc-regular.woff') format('woff'),
+         url('../fonts/amaticsc-regular.ttf') format('truetype'),
+         url('../fonts/amaticsc-regular.svg#amatic_scregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+body {
+    font-family: "Open Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+    background: url('../img/BG-filogramma.jpg') no-repeat top center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-transform: uppercase;
+    font-family: 'amatic_scregular',"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+h3{
+    margin-left: 20px;
+    font-size: 2em;
+    margin-top: 0;
+    color: #685f5f;
+}
+
+p {
+
+    line-height: 1.7;
+    font-family: 'Handlee', cursive;
+    color: #666;
+}
+
+hr {
+    max-width: 400px;
+    border-color: #999999;
+}
+
+
+.btn-cloth{
+    color: #777;
+    font-size: 1.6em;
+    height: 40px;
+    line-height: 40px;
+    padding: 7px 15px;
+    background: url('../img/bg-nav.png') no-repeat top center;
+    border: 0;
+    font-family: 'amatic_scregular';
+    text-decoration: none;
+}
+a:hover.btn-cloth{
+    color: #777;
+    text-decoration: none;
+}
+
+.btn-cloth.active{
+    color: #87bac4;
+    font-weight: bold;
+}
+
+.clear{clear: both;}
+
+.brand,
+.address-bar {
+    display: flex;
+    text-align: center;
+}
+
+.box-img{
+    padding-right: 5px;
+    padding-left: 5px;
+}
+
+.box-img img{width: 100%;}
+
+.box-description{
+    padding-right: 5px;
+    padding-left: 5px;
+}
+
+.family{
+    margin-top: 100px;
+}
+
+.navbar-brand {
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: 2px;
+    display: block;
+    min-height: 150px;
+}
+
+.navbar-brand img{
+    width: 90%;
+}
+
+.navbar-in{
+    padding: 0 60px;
+}
+.navbar-toggle{
+    margin-top: 20px;
+    margin-right: 20px;
+}
+
+.navbar-collapse{
+    border: 0;
+}
+
+
+.navbar-nav {
+    text-transform: uppercase;
+    font-weight: 400;
+    letter-spacing: 3px;
+    font-family: 'amatic_scregular';
+    font-size: 1.25em;
+    display: table;
+    float: none;
+    margin: 0 auto;
+    table-layout: fixed;
+
+}
+
+
+.navbar-default {
+    border: none;
+    background: transparent;
+    background: rgba(255,255,255,0);
+    padding-bottom: 10px;
+
+}
+
+
+.navbar-default .navbar-nav>li>a {
+    color: #777;
+    font-size: 1.4em;
+    height: 60px;
+    line-height: 50px;
+    padding: 0 25px;
+    text-align: center;
+    margin-right: 10px;
+
+}
+
+.navbar-default .navbar-nav>li>a:hover, .navbar-default .navbar-nav>li>a:active {
+    background: url('../img/bg-nav.png') no-repeat top center;
+    color: #87bac4;
+    font-weight: bold;
+}
+
+.navbar-default .navbar-nav>li>a.active {
+    background: url('../img/bg-nav.png') no-repeat top center;
+    color: #87bac4;
+    font-weight: bold;
+}
+
+.navbar-nav>li.mainmenu>a {
+    color: #777;
+    font-size: 1.6em;
+    height: 40px;
+    line-height: 40px;
+    display: inline;
+}
+
+.navbar-nav>li.mainmenu>a:hover {
+    background: url('../img/bg-nav.png') no-repeat top center;
+    color: #87bac4;
+    font-weight: bold;
+}
+.navbar-nav>li.mainmenu>a.active {
+    background: url('../img/bg-nav.png') no-repeat top center;
+    color: #87bac4;
+    font-weight: bold;
+
+}
+
+.img-full {
+    min-width: 100%;
+}
+
+.box {
+    margin-bottom: 0px;
+    padding: 15px 110px;
+    position: relative;
+}
+
+.box-clothes {
+    margin-bottom: 0px;
+    padding: 15px 120px;
+}
+
+.top-1{padding-top: 20px;}
+.top-2{padding-top: 40px;}
+.bottom-2{padding-bottom: 25px;}
+
+.intro-text {
+    text-transform: uppercase;
+    font-size: 1.25em;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.img-border {
+    float: none;
+    margin: 0 auto 0;
+    border: #999999 solid 1px;
+}
+
+.img-left {
+    float: none;
+    margin: 0 auto 0;
+}
+
+/*////// CUSTOM //////*/
+
+.box-txt{
+    padding: 30px 30px; 
+    font-size: 1.2em; 
+    text-align: left; 
+    line-height: 1.7;
+    font-family: 'Handlee', cursive;
+    color: #666;
+}
+.box-txt b{
+    font-weight: bold;
+    color: #f27784;
+}
+
+.icon-right{
+    position: absolute;
+    text-align: right;
+    top: 20px; right: 40px;
+    height: 50px;
+    line-height: 50px;
+}
+
+
+
+footer {
+    
+}
+
+footer p {
+    font-size: 1em;
+    margin: 35px;
+    padding: 20px 0;
+    color: #685f5f;
+}
+
+/*
+
+@media screen and (min-width:768px) {
+    .brand {
+        display: inherit;
+        margin: 0;
+        padding: 30px 0 10px;
+        text-align: center;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        font-family: "Josefin Slab","Helvetica Neue",Helvetica,Arial,sans-serif;
+        font-size: 5em;
+        font-weight: 700;
+        line-height: normal;
+        color: #fff;
+    }
+
+    .top-divider {
+        margin-top: 0;
+    }
+
+    .img-left {
+        float: left;
+        margin-right: 25px;
+    }
+
+    .address-bar {
+        display: inherit;
+        margin: 0;
+        padding: 0 0 40px;
+        text-align: center;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        text-transform: uppercase;
+        font-size: 1.25em;
+        font-weight: 400;
+        letter-spacing: 3px;
+        color: #fff;
+    }
+
+    .navbar {
+        border-radius: 0;
+    }
+
+    .navbar-header {
+        display: none;
+    }
+
+    .navbar {
+        min-height: 0;
+    }
+
+    .navbar-nav>li>a {
+        line-height: normal;
+    }
+
+    .navbar-nav {
+        display: table;
+        float: none;
+        margin: 0 auto;
+        table-layout: fixed;
+        font-size: 1.25em;
+    }
+
+
+}
+
+@media screen and (min-width:1200px) {
+    .box:after {
+        content: '';
+        display: table;
+        clear: both;
+    }
+}
+
+
+ /* Small devices (mobile, 468px and up) */
+
+@media (max-width: 468px) { 
+
+    body {
+    background: url('../img/BG-filogramma.jpg') repeat-y top center;
+    }
+
+    .navbar-brand img{
+        width: 90%;
+        margin-top: 0px;
+    }
+
+    .box-mobile {
+        margin-top: -50px;
+    }
+
+
+    .box {
+        margin-bottom: 0px;
+        padding: 0;
+    }
+
+    .brand img{
+        width: 100%;
+    }
+    .box-clothes{
+        padding: 10px;
+    }
+    .btn-cloth{
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .btn-group, .btn-group-vertical {
+        width: 100%;
+        font-size: 1.2em;
+        line-height: 40px;
+    }
+
+
+    .navbar-in{
+        padding: 0 20px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .navbar-brand {
+        text-transform: uppercase;
+        font-weight: 900;
+        letter-spacing: 2px;
+        display: block;
+        min-height: 80px;
+        text-align: center;
+        max-width: 300px;
+    }
+    .navbar-in{padding: 0 20px;}
+    .navbar-toggle{
+        margin-top: 20px;
+        margin-right: 20px;
+    }
+
+    .box-head img, .box-img img{
+        width: 90%;
+    }
+
+
+
+
+
+ }
+
+ /* Small devices (tablet, 768px and up) */
+
+@media (min-width: 469px) and (max-width: 768px) { 
+    .box {
+        margin-bottom: 0px;
+        padding: 15px 15px;
+    }
+    .box-img img{
+        width: 90%;
+    }
+
+    .btn-cloth{
+        font-size: 1.8em;
+    }
+    .box-clothes{
+        padding: 30px;
+    }
+
+    .navbar-brand {
+        text-transform: uppercase;
+        font-weight: 900;
+        letter-spacing: 2px;
+        display: block;
+        min-height: 80px;
+        text-align: center;
+        max-width: 400px;
+    }
+    .navbar-in{
+        padding: 0 20px;
+        text-align: center;
+        margin: 0 auto;
+    }
+    .navbar-toggle{
+        margin-top: 40px;
+        margin-right: 50px;
+    }
+
+
+ }
+
+ /* Medium devices (desktops, 992px and up) */
+@media (min-width: 769px) and (max-width: 992px) { 
+  
+
+    .navbar-nav {
+        text-transform: uppercase;
+        font-weight: 400;
+        letter-spacing: 3px;
+        font-family: 'amatic_scregular';
+        font-size: 1.25em;
+        display: block;
+        float: none;
+        margin: 0 auto;
+        table-layout: fixed;
+
+    }
+
+ }
+
+
+/* Medium devices (desktops, 992px and up) */
+@media (min-width: 768px) and (max-width: 1200px) { 
+    .navbar-default .navbar-nav>li>a {
+        font-size: 1.3em;
+        padding: 0 20px;
+
+    }
+
+ }
+
+/* Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { 
+
+ }
